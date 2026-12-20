@@ -1,16 +1,11 @@
-# Golden Apple Website
+# Golden Apple website — responsive layout repair
 
-Responsive static website built with HTML, CSS and a small amount of JavaScript. No build tools or dependencies required.
+This package contains the complete static website. All image files are in the same folder as `index.html`; image references in `index.html` have been corrected to match.
 
-## Preview locally
-Open `index.html` in a web browser.
+## Publish to GitHub
+1. Open the existing repository.
+2. Upload/replace every file in this folder at the repository root (the same level as the existing `index.html`). Do not upload the enclosing folder as a nested directory.
+3. Commit the changes to the branch used by GitHub Pages (usually `main`).
+4. Wait for GitHub Pages to finish deploying, then hard-refresh the site with Ctrl+F5.
 
-## Upload to GitHub Pages
-Upload the contents of this folder to the root of your existing GitHub repository, keeping `index.html` in the root and the `assets` folder alongside it. Commit the changes. In GitHub, open Settings → Pages and keep the repository's existing deployment source/branch settings.
-
-## Contact details included
-- WhatsApp: +86 182 5953 7696
-- Email: jierui1035@gmail.com
-- Address: 7218 NW 31st St, Miami, FL 33122, USA
-
-The Global Delivery section replaces the previous Our Warehouses section. The visual phone images are illustrative mockup crops; replace them with approved product photography when available.
+The hero captions are placed below the hero image using CSS Grid rather than absolute positioning. Tablet/narrow laptop widths stack the hero into one column so the image and text cannot overlap.
