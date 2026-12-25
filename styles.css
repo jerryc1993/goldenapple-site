@@ -167,3 +167,23 @@ body { width:100%; min-width:320px; overflow-x:clip; }
 .product-card img{object-fit:contain!important;max-width:38%;width:38%;height:120px;background:#fff;padding:6px;border-radius:7px;flex-shrink:0}
 @media(max-width:1050px){.site-header{gap:14px}.brand{flex:0 1 auto}.nav-links{gap:12px}.nav-links .language-switch{padding:8px 12px}}
 @media(max-width:760px){.site-header{position:relative;flex-wrap:wrap;gap:10px;padding:10px 16px}.brand{min-width:0;flex:1}.menu-toggle{display:block;order:2}.header-cta{order:3;padding:9px 12px;font-size:12px}.nav-links{display:none;order:4;flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:6px 0}.nav-links.open{display:flex}.nav-links a{padding:12px 4px;border-top:1px solid rgba(255,255,255,.1);font-size:14px}.nav-links .language-switch{align-self:flex-start;margin:5px 0 2px;padding:11px 16px}.product-card img{width:34%;max-width:34%;height:96px}}
+
+
+/* Mobile refinements: compact proof points and always-visible locale switch. */
+.mobile-language-switch{display:none}
+@media(max-width:760px){
+  .site-header{gap:8px}
+  .brand{flex:1 1 auto;min-width:0}
+  .menu-toggle{display:block;order:2;flex:0 0 auto;padding:7px 9px}
+  .mobile-language-switch{display:inline-flex;order:3;align-items:center;justify-content:center;gap:4px;flex:0 0 auto;padding:8px 9px;border:1px solid #d7b65b;border-radius:7px;background:#e8c66f;color:#123d2d!important;font-size:10px;font-weight:800;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+  .mobile-language-switch span{font-size:12px}
+  .header-cta{display:none}
+  .nav-links{order:4}
+  .proof-points{grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:10px 10px}
+  .proof-points article{min-width:0;min-height:88px;padding:9px 5px;gap:2px;overflow:hidden}
+  .proof-points strong{font-size:clamp(17px,5.2vw,23px);line-height:1.1;white-space:nowrap}
+  .proof-points span{font-size:clamp(8px,2.45vw,10px);letter-spacing:.015em;line-height:1.2;overflow-wrap:anywhere}
+  .proof-points small{font-size:9px;line-height:1.2;overflow-wrap:anywhere}
+  .proof-points article:nth-child(2){border-right:0}
+  .proof-points article:nth-child(-n+2){border-bottom:1px solid rgba(232,198,111,.32)}
+}
