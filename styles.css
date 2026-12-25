@@ -187,3 +187,19 @@ body { width:100%; min-width:320px; overflow-x:clip; }
   .proof-points article:nth-child(2){border-right:0}
   .proof-points article:nth-child(-n+2){border-bottom:1px solid rgba(232,198,111,.32)}
 }
+
+/* Keep the complete language name visible on mobile. */
+@media(max-width:760px){
+  .mobile-language-switch{font-size:9px;padding:7px 7px;letter-spacing:0}
+}
+/* Give the longer Spanish desktop navigation enough room so FAQ stays on the first row. */
+@media(min-width:761px) and (max-width:1100px){
+  .site-header{gap:8px}
+  .brand{min-width:185px;flex:0 0 auto}
+  .brand img{width:44px;height:44px}
+  .brand-copy strong{font-size:22px}
+  .brand-copy small{font-size:7px;letter-spacing:.5px}
+  .nav-links{gap:8px;min-width:0}
+  .nav-links a{font-size:10px;padding:7px 0}
+  .header-cta{padding:8px 10px;font-size:11px}
+}
