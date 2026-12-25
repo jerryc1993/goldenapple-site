@@ -93,3 +93,18 @@ body { width:100%; min-width:320px; overflow-x:clip; }
   .model-label strong { font-size:14px !important; }
   .model-label span { font-size:10px !important; }
 }
+
+/* Golden Apple homepage updates */
+.section-heading .eyebrow{margin-bottom:6px}.section-subtitle{margin:10px auto 0;max-width:700px;color:var(--muted);font-size:14px}
+.proof-points{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:22px clamp(20px,4vw,64px);background:#fff;border-bottom:1px solid #e2e8e3}
+.proof-points article{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:8px 12px;text-align:center;border-right:1px solid #e3e9e4}.proof-points article:last-child{border-right:0}
+.proof-points strong{color:var(--green);font:700 clamp(22px,2.4vw,32px) Georgia,serif}.proof-points span{color:var(--muted);font-size:13px;font-weight:700}
+.product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.product-card{min-height:142px}.product-card img{width:35%;height:112px}.product-card.featured-product{border-color:var(--gold);box-shadow:0 6px 20px rgba(0,35,24,.08)}.product-card.featured-product h3{font-size:19px}
+.product-card.no-image .product-symbol{width:35%;flex-shrink:0;display:flex;align-items:center;justify-content:center;height:112px;color:var(--gold);background:linear-gradient(135deg,#003b2b,#0c6247);border-radius:6px;font-size:48px}
+.about-copy p{margin:0 0 12px;font-size:15px;color:#53645c}.faq-section{padding:38px clamp(20px,4vw,64px) 44px;background:#fff}
+.faq-list{max-width:900px;margin:22px auto 0;border-top:1px solid #dfe6e0}.faq-list details{padding:17px 4px;border-bottom:1px solid #dfe6e0}.faq-list summary{cursor:pointer;color:var(--green);font-weight:700;font-size:16px}.faq-list details p{margin:10px 0 0;color:var(--muted);font-size:14px;max-width:800px}
+.footer{grid-template-columns:1.2fr 1fr 1.15fr 1.5fr}.footer-contact-heading h2{margin:0;color:#fff;font-size:25px}.footer-contact-heading>p:last-child{color:#d7e4dc;font-size:12px;margin:5px 0 0}
+.copy-button{align-self:flex-start;padding:3px 0;border:0;background:transparent;color:var(--gold);font-size:11px;cursor:pointer}.address-note{color:#bdcec4!important;font-size:10px!important;margin-top:4px}
+.whatsapp-float{position:fixed;z-index:99;right:20px;bottom:20px;display:flex;align-items:center;gap:9px;padding:13px 18px;border-radius:999px;color:#fff;background:#168b50;text-decoration:none;font-size:14px;box-shadow:0 5px 22px rgba(0,0,0,.25)}.whatsapp-float span{font-size:20px;line-height:1}.whatsapp-float:hover{background:#0f7441;transform:translateY(-2px)}.copyright a{color:var(--gold);text-decoration:none;margin-left:12px}
+@media(max-width:1050px){.footer{grid-template-columns:repeat(2,minmax(0,1fr))}.footer-contact-heading{grid-column:1/-1}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.proof-points{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px 12px}.proof-points article:nth-child(2){border-right:0}.proof-points article:nth-child(-n+2){border-bottom:1px solid #e3e9e4}.product-grid{grid-template-columns:1fr}.product-card{min-height:118px}.product-card img,.product-card.no-image .product-symbol{width:34%;height:96px}.faq-section{padding:30px 18px 36px}.faq-list summary{font-size:15px}.footer{grid-template-columns:1fr}.footer-contact-heading{grid-column:auto}.whatsapp-float{right:14px;bottom:14px;padding:12px 15px}}
